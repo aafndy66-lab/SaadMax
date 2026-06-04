@@ -1,0 +1,267 @@
+body {
+      margin: 0;
+    }
+  .header {
+  background: linear-gradient(90deg, #0171f9, #0056c7);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+}
+    .logo{
+      width: 100px;
+    }
+    .link {
+  color: #fff;
+  padding: 8px 14px;
+  text-decoration: none;
+  transition: 0.3s;
+  border-radius: 10px;
+}
+
+.link:hover {
+  background-color: rgba(255,255,255,0.2);
+  transform: translateY(-2px);
+}
+ a:hover{
+   color:#ffffff;
+   background-color: #338dc9;
+border-radius: 15px;
+}
+.button {
+  background: #ff7b54;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.button:hover {
+  transform: scale(1.05);
+}
+.Landing-page {
+  background: linear-gradient(135deg, #0171f9, #00a2ff);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px;
+  color: white;
+  border-radius: 0 0 50px 50px;
+  flex-wrap: wrap;
+}
+.Landing-page-Search {
+  position: relative;
+  margin-top: 15px;
+}
+
+.Landing-page-Search input {
+  border-radius: 50px;
+  border: none;
+  outline: none;
+  height: 40px;
+  padding: 0 15px;
+  width: 250px;
+}
+.Landing-page-Search input {
+border-radius: 50px;
+border: none;
+outline: none;
+height: 30px;
+padding-left:0 10px;
+transform: scale(1.05);
+  cursor: pointer;
+  transition: 0.3s;
+}
+.Landing-page-Search button{
+  position: absolute;
+  left: 200px;
+  background-color: rgb(222, 148, 135);
+  border: none;
+  padding: 5px 15px;
+  border-radius: 15px;
+  height: 32px;
+  transform: scale(1.05);
+  cursor: pointer;
+  transition: 0.3s;
+}
+.Landing-page-image-container img{
+  border-radius: 20px;
+  width: 250px;
+}
+.Landing-page-left-Section{
+  width: 450px;
+}
+.trending-container{
+  padding: 50px;
+}
+
+.trending-header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.games{
+  display: flex;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.game-card {
+  background: rgb(255, 255, 255);
+  border-radius: 20px;
+  padding: 15px;
+  width: 200px;
+  text-align: center;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  cursor: pointer;
+}
+.game-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+.game-card img{
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+.games{
+  display: flex;
+  gap: 20px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+@media (max-width: 768px) {
+
+  .Landing-page {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .games {
+    justify-content: center;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+.game-container{
+  text-align: center;
+  padding: 40px;
+}
+
+.game-container img{
+  border-radius: 15px;
+  margin-bottom: 20px;
+  color: #fff;
+  padding: 8px 14px;
+  text-decoration: none;
+  transition: 0.3s;
+  border-radius: 10px;
+}
+
+.buttons button{
+  margin: 5px;
+  padding: 10px 15px;
+  color: #fff;
+  padding: 8px 14px;
+  text-decoration: none;
+  transition: 0.3s;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.h3.link{
+   color: #fff;
+  padding: 8px 14px;
+  text-decoration: none;
+  transition: 0.3s;
+  border-radius: 10px;
+  }
+  .buttona{
+  background: #5754ff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.buttona:hover {
+  transform: scale(1.05);
+  }
+  
+body{
+  transition: 0.4s;
+}
+
+.dark{
+  background-color: #121212;
+  color: white;
+}
+
+.dark .header{
+  background-color: black;
+}
+
+.dark .Landing-page{
+  background-color: #002b63;
+}
+
+.dark .game-card{
+  background-color: #1e1e1e;
+  color: white;
+}
+
+.pages{
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  flex-wrap: wrap;
+}
+
+.pages button{
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 10px;
+  background-color: #0171f9;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pages button:hover{
+  background-color: #0051b3;
+  transform: scale(1.1);
+}
+.pages{
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  flex-wrap: wrap;
+}
+
+.pages button{
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 10px;
+  background-color: #0171f9;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pages button:hover{
+  background-color: #0051b3;
+  transform: scale(1.1);
+}

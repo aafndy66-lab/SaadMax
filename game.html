@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Game Page</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="game-container">
+
+  <img id="game-img" width="300">
+
+  <h1 id="game-title"></h1>
+
+  <p id="game-desc"></p>
+
+  <div class="buttons">
+    <a id="steam" target="_blank"><button>🎮 Steam</button></a>
+    <a id="epic" target="_blank"><button>🟣 Epic</button></a>
+    <a id="other" target="_blank"><button>🛒 Other</button></a>
+  </div>
+
+  <br>
+  <a href="index.html">⬅ Back</a>
+
+<div class="game-container">
+
+  <img id="gameImage" width="300">
+
+  <h1 id="gameTitle"></h1>
+
+  <p id="gameDescription"></p>
+
+  <div class="buttons">
+    <button class="button">Download</button>
+    <button class="button">Gameplay</button>
+  </div>
+
+</div>
+
+  <script>
+
+const games = {
+
+  gta: {
+    title: "GTA V",
+    image: "images/gta.png",
+    description: "لعبة عالم مفتوح مليئة بالمهمات والسيارات."
+  },
+
+  pes13: {
+    title: "PES 13",
+    image: "images/wp6717269.jpg",
+    description: "واحدة من أفضل ألعاب كرة القدم."
+  },
+
+  re6: {
+    title: "Resident Evil 6",
+    image: "images/Resident-Evil-6.png",
+    description: "لعبة رعب وأكشن شهيرة."
+  },
+
+  pes6: {
+    title: "PES 6",
+    image: "images/d11dd01d0fcbc5b3c0f16ac31497b5dc.jpg",
+    description: "من أفضل أجزاء بيس الكلاسيكية."
+  },
+
+  cyberpunk: {
+    title: "Cyberpunk",
+    image: "images/3374477.jpg",
+    description: "لعبة عالم مفتوح مستقبلية."
+  },
+
+  fifa22: {
+    title: "FIFA 22",
+    image: "images/dfdwd3p-c4874031-c1bc-4e69-83f7-d4cc0ba92673.png",
+    description: "لعبة كرة القدم الشهيرة من EA."
+  },
+
+  spiderman: {
+    title: "Spider Man",
+    image: "images/marvels-spider-man-pc-4k-jf-1920x1080.jpg",
+    description: "لعبة الرجل العنكبوت بعالم مفتوح."
+  },
+
+  blur: {
+    title: "BLUR",
+    image: "images/wp6637364.jpg",
+    description: "لعبة سباقات سريعة وممتعة."
+  },
+
+  deadisland: {
+    title: "DEAD ISLAND",
+    image: "images/dead island_icon.ico",
+    description: "زومبي في كل مكان."
+  },
+
+  pes19: {
+    title: "PES 19",
+    image: "images/pxfuel.jpg",
+    description: "جزء رائع من سلسلة PES."
+  },
+
+  pes17: {
+    title: "PES 17",
+    image: "images/pes17_icon.ico",
+    description: "جزء رائع من سلسلة PES."
+  },
+
+  gtaiv: {
+    title: "GTA IV",
+    image: "images/gta4.ico",
+    description: "لعبة عالم مفتوح مليئة بالمهمات والسيارات."
+  },
+
+  gta_sa: {
+    title: "GTA SA",
+    image: "images/gta_sa_icon.ico",
+    description: "لعبة عالم مفتوح مليئة بالمهمات والسيارات."
+  },
+  gta_vc: {
+    title: "GTA VC",
+    image: "images/gta_vc_icon.ico",
+    description: "لعبة عالم مفتوح مليئة بالمهمات والسيارات."
+  },
+
+  fifa20: {
+    title: "FIFA 20",
+    image: "images/fifa_20_icon_by_hatemtiger_dkv872p-375w-2x.png",
+    description: "لعبة كرة قدم حديثة."
+  }
+ 
+
+};
+
+const params =
+new URLSearchParams(window.location.search);
+
+const gameId =
+params.get("id");
+
+const game =
+games[gameId];
+
+document.getElementById("gameTitle").innerText =
+game.title;
+
+document.getElementById("gameImage").src =
+game.image;
+
+document.getElementById("gameDescription").innerText =
+game.description;
+
+</script>
+</script>
+
+</body>
+</html>
